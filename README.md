@@ -1,2 +1,2 @@
 # Sweeping-Loop-Module
-Sweeping loop module for model railways 
+Dual sweeping loop module for model railways
