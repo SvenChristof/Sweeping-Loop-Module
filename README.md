@@ -17,7 +17,7 @@ Loop 2: <br>
   - H: B2 (DCC Supply Track) <br>
 Supply:
   - I: AV (DCC Supply Module)
-  - J: BV (DCC Supply Module)
+  - J: BV (DCC Supply Module) <br>
 Loop 1:
   - K: A1 (Sensor 1)
   - L: B1 (Sensor 1)
@@ -26,4 +26,4 @@ Loop 1:
   - O: AK (Loop)
   - P: BK (Loop)
   - Q: A2 (DCC Supply Track)
-  - R: B2 (DCC Supply Track)
+  - R: B2 (DCC Supply Track) <br>
