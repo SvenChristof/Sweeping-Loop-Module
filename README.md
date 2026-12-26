@@ -6,7 +6,7 @@ Dual sweeping loop module for model railways:
 <br>
 <br>
 Pinout: <br>
-Loop 2:
+Loop 2: <br>
   - A: A1 (Sensor 1)
   - B: B1 (Sensor 1)
   - C: A2 (Sensor 2)
@@ -14,7 +14,7 @@ Loop 2:
   - E: AK (Loop)
   - F: BK (Loop)
   - G: A2 (DCC Supply Track)
-  - H: B2 (DCC Supply Track)
+  - H: B2 (DCC Supply Track) <br>
 Supply:
   - I: AV (DCC Supply Module)
   - J: BV (DCC Supply Module)
