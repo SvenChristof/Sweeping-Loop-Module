@@ -5,7 +5,7 @@ Dual sweeping loop module for model railways:
 <img src="Pictures/Screenshot 2026-12-22 150934.png" alt="SLM Duo" width="600">
 <br>
 <br>
-Pinout: <br>
+Pinout:
 Loop 2:
   - A: A1 (Sensor 1)
   - B: B1 (Sensor 1)
